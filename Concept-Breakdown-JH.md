@@ -6,4 +6,5 @@ Another feature that has been planned is a bounce mechanic when the player jumps
 
 Map Floorplan:
 
-<img width="678" height="656" alt="image" src="https://github.com/user-attachments/assets/58386ba7-1994-4c62-8d27-df16b8e2df69" />
+<img width="655" height="649" alt="image" src="https://github.com/user-attachments/assets/cbe99e10-c20e-41cb-bcf2-3c9daccd1f92" />
+
